@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101717"><title>Blog · MAPLE</title><meta name="description" content="Predictive lane-change coordination for mixed-autonomy traffic. Explore the MAPLE framework, experiments and controller interface."><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/maple-icon.svg"></head><body class="sub blog"><a class="skip" href="#content">Skip to content</a><header><a class="brand" href="index.html" aria-label="MAPLE home"><img src="assets/maple-wordmark-light.svg" width="108" height="32" alt="MAPLE"></a><nav aria-label="Main navigation"><a href="resources.html">Resources</a><a aria-current="page" href="blog.html">Blog</a><a href="about.html">About</a></nav><a class="button yellow" target="_blank" rel="noopener" href="https://github.com/KWang0405/maple-project#getting-started">Get started ↗</a></header><main id="content" class="gallery">
+  <div class="gallery-hero"><div><h1>MAPLE Blog</h1><nav aria-label="Blog sections"><a href="#directions">Research directions ↓</a><a href="#manuscripts">Manuscripts ↓</a></nav></div></div>
+  <div class="journal"><section id="directions"><h2>Research directions</h2><div class="notes-grid">
+<article><a class="note-card" href="notes/corridor.html">
+  <div class="plate"><img class="cover-photo" src="assets/research/hollywood-freeway.webp" alt="Aerial view of successive ramps along the Hollywood Freeway in Los Angeles." loading="lazy"></div>
+  <h3>Corridor and network coordination</h3><p>Extend MAPLE from one weaving segment to connected ramps, where a lane choice upstream can shift congestion to the next bottleneck.</p>
+</a></article>
+<article><a class="note-card" href="notes/execution.html">
+  <div class="plate"><img class="cover-simulation" src="assets/research/sumo-weave-d4.webp" alt="Vehicle positions and the demand ramp in the MAPLE D4 SUMO weaving scenario." loading="lazy"></div>
+  <h3>Lane-change execution with local observations</h3><p>Use the gaps and relative speeds that a vehicle can observe to decide when it can carry out a lane recommendation.</p>
+</a></article>
+<article><a class="note-card" href="notes/feedback.html">
+  <div class="plate"><img class="cover-plot" src="assets/research/us101-observed-choices.webp" alt="Observed left-lane-change share by predicted preference in the US 101 data." loading="lazy"></div>
+  <h3>Human-driver feedback</h3><p>Model how a human driver opens or closes a gap in response to a connected vehicle, and feed that response into the next traffic forecast.</p>
+</a></article>
+<article><a class="note-card" href="notes/compliance.html">
+  <div class="plate"><img class="cover-photo" src="assets/research/use-both-lanes.webp" alt="Signs on the A132 in Basildon ask drivers to use both lanes." loading="lazy"></div>
+  <h3>Heterogeneous compliance</h3><p>Vary drivers’ willingness to follow advice and compare network travel time at user equilibrium with the system optimum.</p>
+</a></article>
+<article><a class="note-card" href="notes/incentives.html">
+  <div class="plate"><img class="cover-wide-photo" src="assets/research/express-lane-prices.webp" alt="An overhead sign on I-15 displays prices for using the express lanes." loading="lazy"></div>
+  <h3>Incentives for voluntary cooperation</h3><p>Estimate the compensation a driver would need to accept a lane change that benefits other travelers.</p>
+</a></article>
+<article><a class="note-card" href="notes/frontier.html">
+  <div class="plate"><img class="cover-photo" src="assets/research/emissions-inspection.webp" alt="A technician at a vehicle emissions inspection station in Ohio." loading="lazy"></div>
+  <h3>Safety and emissions trade-offs</h3><p>Trace the trade-offs among travel delay, harsh braking and emissions as the lane-choice objective changes.</p>
+</a></article></div></section>
+<section id="manuscripts"><h2>Manuscripts</h2><div class="manuscript-grid"><article><a class="note-card" href="manuscripts/maple-journal.html"><div class="plate"><img src="assets/research/journal.webp" alt="MAPLE framework overview" loading="lazy"></div><small>Journal manuscript · Abstract</small><h3>From Macroscopic Congestion to Microscopic Lane-Change Decisions: A Pigouvian-Inspired Coordination Framework</h3><p>How predicted marginal congestion costs guide sequential lane choices. Includes the US-101 evaluation and the eight-baseline comparison.</p></a></article><article><a class="note-card" href="manuscripts/maple-acc.html"><div class="plate"><img src="assets/research/acc.webp" alt="Macro–micro interface above the weaving road" loading="lazy"></div><small>ACC manuscript · Abstract</small><h3>MAPLE: Macro–Micro Aligned Predictive Lane-Change Coordination for Mixed-Autonomy Traffic Efficiency</h3><p>The conference version introduces the macro–micro interface and tests whether its lane recommendations carry across vehicle controllers.</p></a></article></div></section></div></main><footer><a class="brand" href="index.html">MAPLE</a><span>Lane-change coordination for mixed traffic</span><a href="about.html#contact">Contact ↗</a></footer></body></html>
