@@ -38,9 +38,9 @@ function diagramY(lane, x, y) {
 }
 function draw(canvas, cars) {
   const g = canvas.getContext('2d'), px = x => 18 + .55*x, py = y => 188 - 3.4*y;
-  g.fillStyle = '#142824';
+  g.fillStyle = '#10171e';
   g.fillRect(0, 0, canvas.width, canvas.height);
-  g.strokeStyle = '#65746c';
+  g.strokeStyle = '#53606d';
   g.lineWidth = 8;
   g.lineCap = 'round';
   for (const [lane, points] of Object.entries(networkLanes)) {
@@ -53,12 +53,12 @@ function draw(canvas, cars) {
     g.stroke();
   }
   g.font = '15px monospace';
-  g.fillStyle = '#dcc9a4';
+  g.fillStyle = '#d0d6dc';
   g.fillText('ON-RAMP', px(115), 218);
   g.fillText('OFF-RAMP', px(1110), 218);
   g.fillText('LANE 0', px(630), py(mergePoint[1])+24);
   for (const [x,y,cav,lane] of cars) {
-    g.fillStyle = cav ? '#ffc15b' : '#f0f2ed';
+    g.fillStyle = cav ? '#ff9500' : '#ffffff';
     g.fillRect(px(x)-2.5, py(diagramY(lane,x,y))-2, 5, 4);
   }
 }
